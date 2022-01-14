@@ -1,4 +1,3 @@
-# How to set up voteme
 
 ## Requirements
 

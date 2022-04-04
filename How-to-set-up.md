@@ -112,5 +112,5 @@ npm init
 2. start the nodemon.
 
 ```bash
-nodemon app.js
+npm start
 ```
